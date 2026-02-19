@@ -1,0 +1,22 @@
+{
+  "name": "nodejs-monitoring-app",
+  "version": "1.0.0",
+  "description": "Node.js application with Prometheus metrics and structured logging",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": ["monitoring", "prometheus", "observability"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "prom-client": "^15.1.0",
+    "winston": "^3.11.0",
+    "response-time": "^2.3.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
